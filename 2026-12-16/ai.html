@@ -1,6 +1,10 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>구글 제미나이 에이전트 한국 출시, 무료로 뭘 할 수 있는지 정리했어요</title>
 <style>body{max-width:720px;margin:24px auto;font-family:sans-serif;line-height:1.7}#bar{background:#fff4b8;padding:12px;border-radius:8px;margin-bottom:24px;font-size:15px}</style></head><body>
-<div id="bar">① 제목은 따로 복사: <b>구글 제미나이 에이전트 한국 출시, 무료로 뭘 할 수 있는지 정리했어요</b><br>② 아래 회색 선 밑을 전부 드래그해 복사(Ctrl+C) → 네이버 본문에 붙여넣기(Ctrl+V)<br>태그: #제미나이에이전트 #구글제미나이 #Gemini #AI에이전트 #AI비서 #구글AI #제미나이 #무료AI #AI소식 #AI정보</div><hr>
+<div id="bar"><div style="font-size:20px;font-weight:bold;margin-bottom:10px" id="ttl">구글 제미나이 에이전트 한국 출시, 무료로 뭘 할 수 있는지 정리했어요</div>
+<button onclick="copyTitle()" style="font-size:17px;padding:10px 18px;margin-right:8px">① 제목 복사</button>
+<button onclick="copyBody()" style="font-size:17px;padding:10px 18px">② 본문 복사</button>
+<div id="msg" style="margin-top:10px;color:#c00;font-weight:bold"></div>
+<div style="margin-top:10px;font-size:14px">태그: #제미나이에이전트 #구글제미나이 #Gemini #AI에이전트 #AI비서 #구글AI #제미나이 #무료AI #AI소식 #AI정보</div></div><hr>
 <div id="post">
 <p>구글이 12월 15일에 제미나이 앱에 &#x27;에이전트&#x27; 탭을 새로 열었어요.</p>
 <p>반가운 건 첫 출시 나라가 미국, 캐나다, 호주 그리고 한국이라는 거예요. 보통 이런 건 미국 먼저 하고 한참 뒤에 오는데 이번엔 바로 왔어요.</p>
@@ -71,4 +75,8 @@
 <p>요즘 오픈AI, 앤스로픽, 구글까지 &#x27;AI가 알아서 일해 주는&#x27; 서비스를 다 같이 내고 있어서, 내년엔 이런 AI 비서 하나씩 쓰는 게 당연해질 것 같아요.</p>
 <p><br></p>
 <p><img src="https://ehdwn0120.github.io/trendlab-images/2026-12-16/img/AI_7_3%EC%82%AC%EB%B9%84%EA%B5%90.png" style="max-width:100%"></p>
-</div></body></html>
+</div><script>
+function copyTitle(){const t=document.getElementById('ttl').innerText;navigator.clipboard.writeText(t).then(()=>flash('제목 복사됨! 네이버 제목 칸에 Ctrl+V'));}
+function copyBody(){const el=document.getElementById('post');const r=document.createRange();r.selectNodeContents(el);const s=window.getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();flash('본문 복사됨! 네이버 본문에 Ctrl+V');}
+function flash(m){const f=document.getElementById('msg');f.innerText=m;}
+</script></body></html>

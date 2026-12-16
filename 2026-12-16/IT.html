@@ -1,6 +1,10 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>챗GPT 스카이다이브 vs 클로드 듀엣, 내 일을 대신하는 AI 둘 비교해 봤어요</title>
 <style>body{max-width:720px;margin:24px auto;font-family:sans-serif;line-height:1.7}#bar{background:#fff4b8;padding:12px;border-radius:8px;margin-bottom:24px;font-size:15px}</style></head><body>
-<div id="bar">① 제목은 따로 복사: <b>챗GPT 스카이다이브 vs 클로드 듀엣, 내 일을 대신하는 AI 둘 비교해 봤어요</b><br>② 아래 회색 선 밑을 전부 드래그해 복사(Ctrl+C) → 네이버 본문에 붙여넣기(Ctrl+V)<br>태그: #스카이다이브 #챗GPT스카이다이브 #클로드듀엣 #ClaudeDuet #AI에이전트 #오픈AI #앤스로픽 #챗GPT #클로드 #AI비서 #IT소식</div><hr>
+<div id="bar"><div style="font-size:20px;font-weight:bold;margin-bottom:10px" id="ttl">챗GPT 스카이다이브 vs 클로드 듀엣, 내 일을 대신하는 AI 둘 비교해 봤어요</div>
+<button onclick="copyTitle()" style="font-size:17px;padding:10px 18px;margin-right:8px">① 제목 복사</button>
+<button onclick="copyBody()" style="font-size:17px;padding:10px 18px">② 본문 복사</button>
+<div id="msg" style="margin-top:10px;color:#c00;font-weight:bold"></div>
+<div style="margin-top:10px;font-size:14px">태그: #스카이다이브 #챗GPT스카이다이브 #클로드듀엣 #ClaudeDuet #AI에이전트 #오픈AI #앤스로픽 #챗GPT #클로드 #AI비서 #IT소식</div></div><hr>
 <div id="post">
 <p>이번 주 IT 소식은 거의 &#x27;스카이다이브&#x27; 이야기였죠.</p>
 <p>오픈AI가 12월 14일(미국 시간)에 내놓은 기능인데요, 챗GPT한테 말로 시키면 제 맥을 직접 움직여서 일을 해 준대요.</p>
@@ -77,4 +81,8 @@
 <p><br></p>
 <p>둘 다 아직 나온 지 얼마 안 돼서 실제로 써 본 후기는 더 쌓여야 할 것 같아요.</p>
 <p>써 보신 분 계시면 댓글로 어땠는지 알려 주세요!</p>
-</div></body></html>
+</div><script>
+function copyTitle(){const t=document.getElementById('ttl').innerText;navigator.clipboard.writeText(t).then(()=>flash('제목 복사됨! 네이버 제목 칸에 Ctrl+V'));}
+function copyBody(){const el=document.getElementById('post');const r=document.createRange();r.selectNodeContents(el);const s=window.getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();flash('본문 복사됨! 네이버 본문에 Ctrl+V');}
+function flash(m){const f=document.getElementById('msg');f.innerText=m;}
+</script></body></html>

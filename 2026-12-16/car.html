@@ -1,6 +1,10 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>하이브리드 개소세 감면 올해로 끝, 계약일 말고 &#x27;이 날짜&#x27; 꼭 확인하세요</title>
 <style>body{max-width:720px;margin:24px auto;font-family:sans-serif;line-height:1.7}#bar{background:#fff4b8;padding:12px;border-radius:8px;margin-bottom:24px;font-size:15px}</style></head><body>
-<div id="bar">① 제목은 따로 복사: <b>하이브리드 개소세 감면 올해로 끝, 계약일 말고 &#x27;이 날짜&#x27; 꼭 확인하세요</b><br>② 아래 회색 선 밑을 전부 드래그해 복사(Ctrl+C) → 네이버 본문에 붙여넣기(Ctrl+V)<br>태그: #하이브리드개소세 #개별소비세감면 #하이브리드감면종료 #하이브리드구매 #신차구매 #자동차세금 #연말차구매 #하이브리드차 #자동차정보</div><hr>
+<div id="bar"><div style="font-size:20px;font-weight:bold;margin-bottom:10px" id="ttl">하이브리드 개소세 감면 올해로 끝, 계약일 말고 &#x27;이 날짜&#x27; 꼭 확인하세요</div>
+<button onclick="copyTitle()" style="font-size:17px;padding:10px 18px;margin-right:8px">① 제목 복사</button>
+<button onclick="copyBody()" style="font-size:17px;padding:10px 18px">② 본문 복사</button>
+<div id="msg" style="margin-top:10px;color:#c00;font-weight:bold"></div>
+<div style="margin-top:10px;font-size:14px">태그: #하이브리드개소세 #개별소비세감면 #하이브리드감면종료 #하이브리드구매 #신차구매 #자동차세금 #연말차구매 #하이브리드차 #자동차정보</div></div><hr>
 <div id="post">
 <p>하이브리드 차 알아보고 계신 분들, 요즘 영업점에서 &quot;올해 안에 뽑으셔야 해요&quot;라는 말 많이 들으시죠.</p>
 <p>괜히 겁주는 말이 아니라, 진짜로 하이브리드 개별소비세 감면이 올해 12월 31일로 끝날 가능성이 커졌어요.</p>
@@ -68,4 +72,8 @@
 <p><img src="https://ehdwn0120.github.io/trendlab-images/2026-12-16/img/%EC%9E%90%EB%8F%99%EC%B0%A8_3_3%EC%A4%84%EC%9A%94%EC%95%BD.png" style="max-width:100%"></p>
 <p><br></p>
 <p>※ 세금 내용은 12월 중순 기준이에요. 혹시 연말에 바뀌는 소식이 나오면 다시 정리해 드릴게요.</p>
-</div></body></html>
+</div><script>
+function copyTitle(){const t=document.getElementById('ttl').innerText;navigator.clipboard.writeText(t).then(()=>flash('제목 복사됨! 네이버 제목 칸에 Ctrl+V'));}
+function copyBody(){const el=document.getElementById('post');const r=document.createRange();r.selectNodeContents(el);const s=window.getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();flash('본문 복사됨! 네이버 본문에 Ctrl+V');}
+function flash(m){const f=document.getElementById('msg');f.innerText=m;}
+</script></body></html>
